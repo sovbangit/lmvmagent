@@ -1,0 +1,15 @@
+{
+  "defaultAction": "SCMP_ACT_ALLOW",
+  "syscalls": [
+    { "names": ["execve", "fork", "vfork", "clone"], "action": "SCMP_ACT_KILL" },
+    { "names": ["mount", "umount", "pivot_root", "chroot"], "action": "SCMP_ACT_KILL" },
+    { "names": ["reboot", "kexec_load", "kexec_file_load"], "action": "SCMP_ACT_KILL" },
+    { "names": ["init_module", "finit_module", "delete_module"], "action": "SCMP_ACT_KILL" },
+    { "names": ["ptrace", "process_vm_readv", "process_vm_writev"], "action": "SCMP_ACT_KILL" },
+    { "names": ["keyctl", "add_key", "request_key"], "action": "SCMP_ACT_KILL" },
+    { "names": ["bpf"], "action": "SCMP_ACT_KILL" },
+    { "names": ["perf_event_open"], "action": "SCMP_ACT_KILL" },
+    { "names": ["swapon", "swapoff"], "action": "SCMP_ACT_KILL" },
+    { "names": ["mknod"], "action": "SCMP_ACT_ERRNO" }
+  ]
+}

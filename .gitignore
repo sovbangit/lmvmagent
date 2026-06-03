@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.o
+*.ll
+*.ll~
+program
+bootstrap
+lambda.zip
+lmvm-work/
+.env
